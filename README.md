@@ -33,7 +33,9 @@ Un ejemplo aparece en el instituto, cuando Miles empieza a notar los efectos de 
 
 En la secuencia de la picadura, la pantalla se divide en recuadros que recuerdan a las viñetas del cómic. Muestran primeros planos de la araña picando a Miles y después imágenes de colores intensos que sugieren los cambios en su organismo. Un recurso que en el cómic organiza la lectura de la página pasa aquí a organizar cómo vemos la transformación del personaje.
 
-picadura
+![La picadura de la araña y la transformación de Miles representadas mediante viñetas animadas](Recursos/spiderman-picadura.gif)
+
+*Viñetas y cambios de tratamiento visual en la secuencia de la picadura. Fuente: Spider-Man: Into the Spider-Verse (2018), fragmento publicado por [Best Of The Scenes](https://www.youtube.com/watch?v=fPTVL_LlbRk), adaptado a GIF.*
 
 Estas escenas muestran recursos gráficos del cómic, pero la hibridación también se observa en su construcción técnica. Según Sony Pictures Imageworks (s. f.), el equipo desarrolló un sistema para dibujar líneas sobre los personajes y convertirlas en geometría preparada para animarse. Los trazos acompañaban sus movimientos y expresiones. El acabado incorpora tramas de puntos y rayados inspirados en la impresión del cómic: los personajes tienen volumen, pero conservan una apariencia dibujada. 
 
@@ -55,11 +57,19 @@ Sketch Ocean es una instalación digital interactiva de teamLab, desarrollada de
 
 Una de las cosas que más me interesó fue reconocer el mismo dibujo en el papel y en la proyección. En las capturas del pez espada se conservan los colores y las marcas que ha dejado la persona al colorearlo, lo que permite seguir la transformación de esa creación. Aunque ahora se mueve dentro de un entorno digital, sigue siendo posible reconocer los trazos del dibujo original y distinguirlo de las demás aportaciones.
 
-dibujos y proyectado
+![Plantilla de un pez espada coloreada en papel](Recursos/sketch-pez.png)
+
+![El mismo pez espada incorporado al océano digital](Recursos/sketch-proyectado.png)
+
+*El pez espada conserva los colores y trazos del dibujo al incorporarse al océano digital. Fuente: capturas del vídeo [Sketch Ocean, de teamLab](https://www.youtube.com/watch?v=2hBZufJNYVA).*
 
 Al observar las figuras en movimiento, también percibí diferencias en su apariencia. Algunos peces me recuerdan a una hoja de papel al darle la vuelta, mientras que la figura que identifico como una anémona transmite una mayor sensación de volumen, aunque también procede de una plantilla coloreada. El gran tiburón ballena refuerza esa impresión de profundidad y me llama la atención cómo esas apariencias conviven dentro del mismo entorno. 
 
-dibujo y gif
+![Dibujos coloreados en papel, incluida la figura identificada como una anémona](Recursos/sketch-dibujos.png)
+
+![La figura coloreada se mueve con apariencia de volumen dentro del océano digital](Recursos/sketch-anemona.gif)
+
+*Comparación entre el dibujo en papel y su representación animada. Fuente: vídeo [Sketch Ocean, de teamLab](https://www.youtube.com/watch?v=2hBZufJNYVA), con captura y fragmento adaptado a GIF.*
 
 Relaciono esta obra con la hibridación que plantea Manovich (2013, cap. 3), porque el dibujo en papel se combina con la animación y la interacción programada. El escaneado permite incorporar su apariencia al entorno digital, pero la transformación continúa cuando la figura se mueve y responde al público. Según teamLab (s. f.), los peces se alejan al tocarlos y pueden acercarse a las bolsas de alimento virtual. El dibujo conserva los colores elegidos por su autor y adquiere un comportamiento que depende tanto del software como de las acciones de otras personas.
 
@@ -67,7 +77,9 @@ La hibridación se encuentra en esa relación entre la apariencia del dibujo, su
 
 Otro detalle que me llamó la atención fue la etiqueta «Born Tokyo» junto a uno de los animales, en una sala identificada como Beijing. Según teamLab (s. f.), los atunes pueden desplazarse entre instalaciones de Sketch Ocean y Sketch Aquarium: Connected World situadas en distintas exposiciones. Esto permite encontrar dibujos realizados en otros lugares. Esta conexión amplía el espacio compartido de la obra al reunir creaciones de personas que no necesitan coincidir físicamente para participar.
 
-pez con cartel
+![Etiqueta Born Tokyo junto a una figura en la instalación de Beijing](Recursos/sketch-borntokyo.png)
+
+*La etiqueta «Born Tokyo» indica la procedencia de una de las creaciones presentes en la sala de Beijing. Fuente: captura del vídeo [Sketch Ocean, de teamLab](https://www.youtube.com/watch?v=2hBZufJNYVA).*
 
 Siguiendo a Manovich (2013, cap. 2), también puedo distinguir técnicas específicas e independientes del medio. Las primeras trabajan con determinados tipos de datos, como ocurre al modificar la geometría de un modelo tridimensional, mientras que las segundas realizan operaciones aplicables a contenidos diferentes, como copiar o transmitir archivos. Las fuentes consultadas no explican todos los detalles técnicos de Sketch Ocean, por lo que no puedo clasificar cada procedimiento utilizado. Sin embargo, la conexión entre exposiciones permite observar cómo la transmisión de contenido digital amplía la circulación del dibujo y lo desvincula de un único lugar de exhibición.
 
