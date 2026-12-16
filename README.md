@@ -27,7 +27,9 @@ Ya había trabajado con esta película en una actividad de audiodescripción, qu
 
 Un ejemplo aparece en el instituto, cuando Miles empieza a notar los efectos de la picadura. Sus pensamientos se presentan mediante cartelas amarillas, un recurso propio del cómic. Podemos leer lo que piensa mientras seguimos viendo sus gestos y lo que ocurre en el pasillo. La aparición y distribución de los textos acompañan su confusión e incorporan la lectura al desarrollo de la escena. El recurso conserva una función narrativa del cómic, adaptada ahora al tiempo y al movimiento de la película.
 
-pensamientos
+![Cartelas amarillas que muestran los pensamientos de Miles en el instituto](Recursos/spiderman-pensamientos.gif)
+
+*Cartelas de pensamiento integradas en la escena animada. Fuente: Spider-Man: Into the Spider-Verse (2018), fragmento publicado por [Best Of The Scenes](https://www.youtube.com/watch?v=KDclcX8qpbE), adaptado a GIF.*
 
 En la secuencia de la picadura, la pantalla se divide en recuadros que recuerdan a las viñetas del cómic. Muestran primeros planos de la araña picando a Miles y después imágenes de colores intensos que sugieren los cambios en su organismo. Un recurso que en el cómic organiza la lectura de la página pasa aquí a organizar cómo vemos la transformación del personaje.
 
